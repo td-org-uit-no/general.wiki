@@ -1,1 +1,0 @@
-# Teknisk ansvarlig i TD
