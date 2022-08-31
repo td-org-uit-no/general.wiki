@@ -17,7 +17,7 @@
 
 - [Hjem](https://hello.ca)
 - [Server reglement]()
-- [Oppsett VM]()
+- [Oppsett VM](https://github.com/td-org-uit-no/general/wiki/Oppsett-VM)
 
 </details>
 
