@@ -15,9 +15,9 @@
 
 <details><summary>Teknisk</summary>
 
-- [Hjem](https://hello.ca)
-- [Server reglement]()
-- [Oppsett VM](https://github.com/td-org-uit-no/general/wiki/Oppsett-VM)
+- [Hjem]()
+- [Server Reglement](https://github.com/td-org-uit-no/general/wiki/Server-Reglement)
+- [Oppsett Virtual Machine](https://github.com/td-org-uit-no/general/wiki/Oppsett-VM)
 
 </details>
 
